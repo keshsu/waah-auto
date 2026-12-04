@@ -1,0 +1,45 @@
+{
+  "slug": "yamaha-mt-15",
+  "brand": "Yamaha",
+  "model": "MT-15 V2",
+  "category": "Naked",
+  "nepalLaunchYear": 2022,
+  "currentPriceNpr": 569900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 155,
+    "powerBhp": 18.4,
+    "mileageKmpl": 45,
+    "fuelType": "Petrol",
+    "transmission": "6-speed",
+    "abs": "Single channel"
+  },
+  "summary": "Premium 155cc naked with R15 DNA. Priced above mass-market Pulsars; bought for handling feel and brand pull in Kathmandu.",
+  "sources": [
+    "Yamaha Nepal / dealer communications",
+    "Public Nepal price lists"
+  ],
+  "priceHistory": [
+    { "date": "2022-08", "priceNpr": 529900, "note": "Early V2 window (sample)" },
+    { "date": "2023-10", "priceNpr": 549900, "note": "Festival season list" },
+    { "date": "2024-09", "priceNpr": 559900, "note": "Minor revision pricing" },
+    { "date": "2025-06", "priceNpr": 569900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2022,
+      "title": "V2 push",
+      "detail": "MT-15 becomes a status 155cc option in the valley."
+    },
+    {
+      "year": 2024,
+      "title": "Creator favorite",
+      "detail": "Frequent subject of YouTube and Reels comparison content."
+    },
+    {
+      "year": 2025,
+      "title": "Premium tier holds",
+      "detail": "Price stays elevated vs Bajaj/TVS rivals with similar displacement."
+    }
+  ]
+}

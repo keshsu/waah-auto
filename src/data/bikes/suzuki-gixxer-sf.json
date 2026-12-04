@@ -1,0 +1,45 @@
+{
+  "slug": "suzuki-gixxer-sf",
+  "brand": "Suzuki",
+  "model": "Gixxer SF 155",
+  "category": "Sports",
+  "nepalLaunchYear": 2018,
+  "currentPriceNpr": 382900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 155,
+    "powerBhp": 13.6,
+    "mileageKmpl": 45,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Single channel"
+  },
+  "summary": "Fully faired 155cc sports commute bike. Chosen for looks and everyday usability more than outright race pace.",
+  "sources": [
+    "Suzuki Nepal price communications",
+    "Showroom list observations"
+  ],
+  "priceHistory": [
+    { "date": "2019-05", "priceNpr": 299900, "note": "Earlier list (sample)" },
+    { "date": "2021-11", "priceNpr": 339900, "note": "BS6 / refresh era" },
+    { "date": "2024-01", "priceNpr": 369900, "note": "Market adjustment" },
+    { "date": "2025-06", "priceNpr": 382900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2018,
+      "title": "Faired favorite",
+      "detail": "Gixxer SF becomes a common first sports-look bike."
+    },
+    {
+      "year": 2022,
+      "title": "Style refresh",
+      "detail": "Updated graphics and features keep showroom interest."
+    },
+    {
+      "year": 2025,
+      "title": "Steady seller",
+      "detail": "Competes with Apache and Pulsar faired options on price."
+    }
+  ]
+}

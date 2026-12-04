@@ -1,0 +1,45 @@
+{
+  "slug": "tvs-apache-rtr-160",
+  "brand": "TVS",
+  "model": "Apache RTR 160 4V",
+  "category": "Naked",
+  "nepalLaunchYear": 2019,
+  "currentPriceNpr": 405900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 159.7,
+    "powerBhp": 17.6,
+    "mileageKmpl": 45,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Single channel"
+  },
+  "summary": "Sharp-handling street sport from TVS. Often compared with Pulsar N160 and Yamaha FZ for young riders wanting a race-derived feel.",
+  "sources": [
+    "TVS Nepal / Jagdamba channel price lists",
+    "Comparison content common in Nepal"
+  ],
+  "priceHistory": [
+    { "date": "2020-03", "priceNpr": 329900, "note": "Earlier list (sample)" },
+    { "date": "2022-09", "priceNpr": 369900, "note": "Feature updates" },
+    { "date": "2024-05", "priceNpr": 389900, "note": "Market hike" },
+    { "date": "2025-06", "priceNpr": 405900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2019,
+      "title": "4V era",
+      "detail": "Apache RTR 160 4V expands TVS performance street share."
+    },
+    {
+      "year": 2023,
+      "title": "Race DNA marketing",
+      "detail": "Strong presence in creator compare videos."
+    },
+    {
+      "year": 2025,
+      "title": "Value performance",
+      "detail": "Sits under MT-15 pricing while chasing similar buyer emotion."
+    }
+  ]
+}

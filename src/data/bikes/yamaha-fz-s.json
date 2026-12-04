@@ -1,0 +1,45 @@
+{
+  "slug": "yamaha-fz-s",
+  "brand": "Yamaha",
+  "model": "FZ-S FI",
+  "category": "Naked",
+  "nepalLaunchYear": 2017,
+  "currentPriceNpr": 439900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 149,
+    "powerBhp": 12.2,
+    "mileageKmpl": 45,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Single channel"
+  },
+  "summary": "Long-trusted Yamaha street naked. Less flashy than MT-15, still valued for refinement and resale in Nepal.",
+  "sources": [
+    "Yamaha Nepal dealer lists",
+    "Used market observations"
+  ],
+  "priceHistory": [
+    { "date": "2019-02", "priceNpr": 329900, "note": "Earlier generation (sample)" },
+    { "date": "2021-08", "priceNpr": 379900, "note": "FI / update pricing" },
+    { "date": "2023-12", "priceNpr": 419900, "note": "New gen adjustments" },
+    { "date": "2025-06", "priceNpr": 439900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2017,
+      "title": "Street icon",
+      "detail": "FZ-S remains a default Yamaha street recommendation."
+    },
+    {
+      "year": 2021,
+      "title": "FI generation",
+      "detail": "Fuel injection and refreshes modernize the lineup."
+    },
+    {
+      "year": 2025,
+      "title": "Reliable middle path",
+      "detail": "Sits between Shine-class commute and MT-15 premium emotion."
+    }
+  ]
+}

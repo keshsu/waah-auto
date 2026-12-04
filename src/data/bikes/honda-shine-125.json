@@ -1,0 +1,45 @@
+{
+  "slug": "honda-shine-125",
+  "brand": "Honda",
+  "model": "Shine 125",
+  "category": "Commuter",
+  "nepalLaunchYear": 2018,
+  "currentPriceNpr": 282900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 124,
+    "powerBhp": 10.6,
+    "mileageKmpl": 60,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "CBS"
+  },
+  "summary": "Core Honda commute bike in Nepal. Buyers prioritize reliability, mileage, and resale more than peak power.",
+  "sources": [
+    "Honda Nepal showroom lists",
+    "Common market asking prices"
+  ],
+  "priceHistory": [
+    { "date": "2020-01", "priceNpr": 229900, "note": "Earlier list (sample)" },
+    { "date": "2022-06", "priceNpr": 254900, "note": "Gradual increase" },
+    { "date": "2024-03", "priceNpr": 274900, "note": "Updated trims" },
+    { "date": "2025-06", "priceNpr": 282900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2018,
+      "title": "Commute staple",
+      "detail": "Shine becomes a default family / first-bike recommendation."
+    },
+    {
+      "year": 2022,
+      "title": "BS6-era updates",
+      "detail": "Spec and price updates land with emission and feature refreshes."
+    },
+    {
+      "year": 2025,
+      "title": "Value anchor",
+      "detail": "Still the benchmark for trustworthy 125cc ownership cost."
+    }
+  ]
+}

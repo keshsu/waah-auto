@@ -1,0 +1,45 @@
+{
+  "slug": "hero-xpulse-200",
+  "brand": "Hero",
+  "model": "XPulse 200",
+  "category": "Adventure",
+  "nepalLaunchYear": 2020,
+  "currentPriceNpr": 506900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 199.6,
+    "powerBhp": 19.1,
+    "mileageKmpl": 40,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Single channel"
+  },
+  "summary": "Go-to adventure / dual-sport option for Nepal's mixed roads. Popular with riders who leave ring-road asphalt often.",
+  "sources": [
+    "Hero Nepal dealer lists",
+    "Adventure riding community discussions"
+  ],
+  "priceHistory": [
+    { "date": "2020-08", "priceNpr": 429900, "note": "Early Nepal availability (sample)" },
+    { "date": "2022-07", "priceNpr": 469900, "note": "Updated variants" },
+    { "date": "2024-04", "priceNpr": 489900, "note": "Pro / kit dependent" },
+    { "date": "2025-06", "priceNpr": 506900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2020,
+      "title": "Adventure accessible",
+      "detail": "XPulse makes dual-sport ownership realistic for more riders."
+    },
+    {
+      "year": 2023,
+      "title": "Trail content boom",
+      "detail": "Creators use it for off-road and touring clips around Nepal."
+    },
+    {
+      "year": 2025,
+      "title": "Segment leader mindshare",
+      "detail": "Still the first name many buyers search for adventure bikes."
+    }
+  ]
+}

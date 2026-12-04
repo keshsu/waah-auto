@@ -1,69 +1,91 @@
-import Image from "next/image";
+import Link from "next/link";
+import { BikeCard } from "@/components/BikeCard";
+import { getAllBikes } from "@/data/bikes";
+import { SITE } from "@/lib/site";
 
-export default function Home() {
+export default function HomePage() {
+  const bikes = getAllBikes();
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div>
+      <section className="border-b border-slate-200 bg-[radial-gradient(ellipse_at_top,_#134e4a_0%,_#0b1220_55%)] text-white">
+        <div className="mx-auto max-w-6xl px-4 py-16 sm:py-20">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal-300">
+            {SITE.name}
           </p>
+          <h1 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-4xl font-semibold tracking-tight sm:text-5xl">
+            Nepal bike research with downloadable infographics
+          </h1>
+          <p className="mt-4 max-w-2xl text-lg text-slate-200">
+            Price history graphs, model journeys, and A vs B cards — built for
+            riders who want clarity and creators who need ready-to-post assets.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link
+              href="/compare"
+              className="rounded-md bg-teal-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-teal-400"
+            >
+              Compare bikes
+            </Link>
+            <Link
+              href="/about"
+              className="rounded-md border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10"
+            >
+              How we source truth
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-12">
+        <div className="mb-6 flex items-end justify-between gap-4">
+          <div>
+            <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold text-slate-900">
+              Featured Nepal bikes
+            </h2>
+            <p className="mt-1 text-sm text-slate-600">
+              Seed models with sample NPR history — replace with verified figures
+              as you research.
+            </p>
+          </div>
+          <Link href="/compare" className="text-sm font-medium text-teal-700">
+            Open compare →
+          </Link>
         </div>
-      </main>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {bikes.map((bike) => (
+            <BikeCard key={bike.slug} bike={bike} />
+          ))}
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 bg-white">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">
+          {[
+            {
+              title: "Price graphs",
+              body: "Download NPR hike/drop charts for Reels, Shorts, and thumbnails.",
+            },
+            {
+              title: "Journey timelines",
+              body: "Tell a model’s Nepal story visually — launch to today.",
+            },
+            {
+              title: "Compare cards",
+              body: "Side-by-side specs and price for honest creator research.",
+            },
+          ].map((item) => (
+            <div key={item.title}>
+              <h3 className="font-[family-name:var(--font-display)] text-lg font-semibold text-slate-900">
+                {item.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                {item.body}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

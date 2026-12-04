@@ -1,0 +1,45 @@
+{
+  "slug": "royal-enfield-hunter-350",
+  "brand": "Royal Enfield",
+  "model": "Hunter 350",
+  "category": "Cruiser",
+  "nepalLaunchYear": 2023,
+  "currentPriceNpr": 494900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 349,
+    "powerBhp": 20.2,
+    "mileageKmpl": 36,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Dual channel"
+  },
+  "summary": "Accessible modern RE for Nepal city roads. Smaller and lighter feeling than Classic, with strong social media visibility.",
+  "sources": [
+    "RE Nepal / distributor price cards",
+    "Launch coverage"
+  ],
+  "priceHistory": [
+    { "date": "2023-04", "priceNpr": 459900, "note": "Launch window (sample)" },
+    { "date": "2024-02", "priceNpr": 474900, "note": "Color / trim refresh" },
+    { "date": "2024-11", "priceNpr": 484900, "note": "Festival list" },
+    { "date": "2025-06", "priceNpr": 494900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2023,
+      "title": "Nepal launch buzz",
+      "detail": "Hunter opens RE ownership to younger urban buyers."
+    },
+    {
+      "year": 2024,
+      "title": "Customization wave",
+      "detail": "Aftermarket and content creators amplify the model."
+    },
+    {
+      "year": 2025,
+      "title": "Steady climb",
+      "detail": "List price rises; street deals still depend on festival schemes."
+    }
+  ]
+}

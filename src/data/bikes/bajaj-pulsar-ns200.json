@@ -1,0 +1,45 @@
+{
+  "slug": "bajaj-pulsar-ns200",
+  "brand": "Bajaj",
+  "model": "Pulsar NS200",
+  "category": "Naked",
+  "nepalLaunchYear": 2017,
+  "currentPriceNpr": 451000,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 199.5,
+    "powerBhp": 24.5,
+    "mileageKmpl": 35,
+    "fuelType": "Petrol",
+    "transmission": "6-speed",
+    "abs": "Dual channel"
+  },
+  "summary": "Long-running performance street bike in Nepal. Known for punchy mid-range and a loyal following among riders who want more than a 150cc commute tool.",
+  "sources": [
+    "Historical dealer price notes",
+    "Nepal two-wheeler market observations"
+  ],
+  "priceHistory": [
+    { "date": "2019-01", "priceNpr": 365000, "note": "Earlier generation list (sample)" },
+    { "date": "2021-06", "priceNpr": 399000, "note": "Gradual hike" },
+    { "date": "2023-10", "priceNpr": 435000, "note": "Updated kit / ABS era" },
+    { "date": "2025-06", "priceNpr": 451000, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2017,
+      "title": "Established in Nepal",
+      "detail": "NS200 cements Pulsar as more than a commute badge."
+    },
+    {
+      "year": 2021,
+      "title": "ABS mainstream",
+      "detail": "Safety kit expectations rise; pricing follows."
+    },
+    {
+      "year": 2025,
+      "title": "Still compared often",
+      "detail": "Remains a default alternative to Duke / Apache performance street bikes."
+    }
+  ]
+}

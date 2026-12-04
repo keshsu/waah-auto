@@ -1,0 +1,45 @@
+{
+  "slug": "ktm-200-duke",
+  "brand": "KTM",
+  "model": "200 Duke",
+  "category": "Naked",
+  "nepalLaunchYear": 2016,
+  "currentPriceNpr": 624900,
+  "sampleData": true,
+  "specs": {
+    "engineCc": 199.5,
+    "powerBhp": 25,
+    "mileageKmpl": 32,
+    "fuelType": "Petrol",
+    "transmission": "6-speed",
+    "abs": "Dual channel"
+  },
+  "summary": "Orange badge performance street bike. Higher purchase price and running expectations; still a dream compare for many Nepal riders.",
+  "sources": [
+    "KTM Nepal dealer pricing",
+    "Public reviews and launch notes"
+  ],
+  "priceHistory": [
+    { "date": "2019-01", "priceNpr": 499000, "note": "Earlier list (sample)" },
+    { "date": "2022-05", "priceNpr": 565000, "note": "Updated generation pricing" },
+    { "date": "2024-08", "priceNpr": 605000, "note": "Premium segment hike" },
+    { "date": "2025-06", "priceNpr": 624900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    {
+      "year": 2016,
+      "title": "Performance icon",
+      "detail": "Duke defines the aspirational naked class in Nepal."
+    },
+    {
+      "year": 2022,
+      "title": "Generation refresh",
+      "detail": "Newer styling and electronics keep the bike relevant."
+    },
+    {
+      "year": 2025,
+      "title": "Premium lane",
+      "detail": "Sits clearly above mass Pulsar pricing with matching brand pull."
+    }
+  ]
+}
