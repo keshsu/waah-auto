@@ -29,12 +29,24 @@ Edit or add JSON files under `src/data/bikes/`, then register them in `src/data/
 
 Seed prices are marked `"sampleData": true` until you verify against dealer / primary sources.
 
+## Live links
+
+- **Site:** https://waah-auto.vercel.app
+- **GitHub:** https://github.com/keshsu/waah-auto
+
 ## Deploy (Vercel)
 
-1. Push this repo to GitHub.
-2. Import the repo in [Vercel](https://vercel.com/new).
-3. Framework preset: Next.js (defaults are fine).
-4. Deploy. Optional: add custom domain `waahauto.com` later.
+Already deployed once via Vercel CLI. For auto-deploys on push:
+
+1. Open the Vercel project → Settings → Git
+2. Connect `keshsu/waah-auto`
+3. Optional: add custom domain `waahauto.com` later
+
+Redeploy from this folder:
+
+```bash
+npx vercel --prod
+```
 
 Infographic credit currently shows `waahauto.com` as a placeholder brand URL.
 
