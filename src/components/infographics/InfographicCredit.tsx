@@ -6,7 +6,7 @@ export function InfographicCredit() {
       <span>
         Source: {SITE.credit} · Free with credit · {SITE.urlHint}
       </span>
-      <span className="font-medium text-teal-800">{SITE.name}</span>
+      <span className="font-medium text-[#0f0f0f]">{SITE.name}</span>
     </div>
   );
 }

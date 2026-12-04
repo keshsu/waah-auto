@@ -1,0 +1,86 @@
+{
+  "slug": "honda-dio-125",
+  "brand": "Honda",
+  "model": "Dio 125",
+  "category": "Scooter",
+  "nepalLaunchYear": 2022,
+  "currentPriceNpr": 329900,
+  "sampleData": true,
+  "imageHint": "scooter-commute",
+  "specs": {
+    "engineCc": 124,
+    "powerBhp": 8.2,
+    "mileageKmpl": 48,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "abs": "CBS"
+  },
+  "summary": "One of Nepal’s default scooter conversations — light, familiar Honda service network, strong for city errands and first-time riders.",
+  "sources": [
+    "Honda Nepal dealer list observations",
+    "Public Nepal price roundups"
+  ],
+  "priceHistory": [
+    {
+      "date": "2022-06",
+      "priceNpr": 299900,
+      "note": "Early list (sample)"
+    },
+    {
+      "date": "2023-10",
+      "priceNpr": 314900,
+      "note": "Festival window"
+    },
+    {
+      "date": "2024-08",
+      "priceNpr": 324900,
+      "note": "Trim updates"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 329900,
+      "note": "Current list (sample)"
+    }
+  ],
+  "journey": [
+    {
+      "year": 2022,
+      "title": "125 scooter push",
+      "detail": "Dio 125 strengthens Honda’s automatic lane in Nepal."
+    },
+    {
+      "year": 2024,
+      "title": "Creator staple",
+      "detail": "Frequent compare subject against Ntorq and Activa-class rivals."
+    },
+    {
+      "year": 2025,
+      "title": "Volume mindshare",
+      "detail": "Still a first recommendation for many families."
+    }
+  ],
+  "lineageName": "Honda Dio scooter evolution",
+  "evolution": [
+    {
+      "year": 2012,
+      "eraLabel": "Dio youth scooter",
+      "look": "Compact automatic with playful graphics.",
+      "vibe": "First freedom machine for many riders.",
+      "whatChanged": "Scooter culture normalized daily mobility without gears."
+    },
+    {
+      "year": 2022,
+      "eraLabel": "Dio 125 chapter",
+      "look": "Bigger-displacement Dio language in Nepal ads.",
+      "vibe": "More usable for two-up city runs.",
+      "whatChanged": "125cc made the Dio conversation more serious."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Current Dio 125 as default scooter compare.",
+      "vibe": "Creators stack it against Ntorq energy.",
+      "whatChanged": "Evolution = from cute scooter to capability debate."
+    }
+  ]
+}

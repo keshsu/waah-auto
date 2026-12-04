@@ -3,12 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "scrape": "node scripts/scrape/run.mjs"
   },
   "dependencies": {
+    "cheerio": "^1.2.0",
     "html-to-image": "^1.11.13",
     "next": "16.5.0",
     "react": "19.3.1",
@@ -16,6 +18,7 @@
     "recharts": "^3.11.3"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

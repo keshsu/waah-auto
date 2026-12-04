@@ -20,10 +20,26 @@
     "Common market asking prices"
   ],
   "priceHistory": [
-    { "date": "2020-01", "priceNpr": 229900, "note": "Earlier list (sample)" },
-    { "date": "2022-06", "priceNpr": 254900, "note": "Gradual increase" },
-    { "date": "2024-03", "priceNpr": 274900, "note": "Updated trims" },
-    { "date": "2025-06", "priceNpr": 282900, "note": "Current list (sample)" }
+    {
+      "date": "2020-01",
+      "priceNpr": 229900,
+      "note": "Earlier list (sample)"
+    },
+    {
+      "date": "2022-06",
+      "priceNpr": 254900,
+      "note": "Gradual increase"
+    },
+    {
+      "date": "2024-03",
+      "priceNpr": 274900,
+      "note": "Updated trims"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 282900,
+      "note": "Current list (sample)"
+    }
   ],
   "journey": [
     {
@@ -40,6 +56,38 @@
       "year": 2025,
       "title": "Value anchor",
       "detail": "Still the benchmark for trustworthy 125cc ownership cost."
+    }
+  ],
+  "lineageName": "Honda Shine commute evolution",
+  "imageHint": "commuter-sporty",
+  "evolution": [
+    {
+      "year": 2006,
+      "eraLabel": "Shine idea",
+      "look": "Clean Honda commute silhouette — trust over flash.",
+      "vibe": "Family recommendation energy.",
+      "whatChanged": "Honda locked the reliable 125 mental slot."
+    },
+    {
+      "year": 2018,
+      "eraLabel": "Nepal staple years",
+      "look": "Familiar Shine lines filling parking lots.",
+      "vibe": "If you asked elders, Shine was on the shortlist.",
+      "whatChanged": "Service network + resale became the product."
+    },
+    {
+      "year": 2022,
+      "eraLabel": "BS6 / refresh era",
+      "look": "Updated panels and console language.",
+      "vibe": "Still commute-first, slightly more modern in photos.",
+      "whatChanged": "Emission and feature updates without losing calm identity."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Current Shine 125 as the volume benchmark.",
+      "vibe": "Then and now both say: boring in a good way.",
+      "whatChanged": "Price story is slow hikes — evolution is trust compounded."
     }
   ]
 }

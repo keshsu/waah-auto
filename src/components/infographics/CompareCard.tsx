@@ -35,7 +35,7 @@ export function CompareCard({ a, b, cardId }: Props) {
       className="w-full max-w-[1200px] rounded-xl border border-slate-200 bg-white p-6 text-slate-900 shadow-sm"
       style={{ width: 1200 }}
     >
-      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-teal-700">
+      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#6f8800]">
         Head-to-head · Nepal
       </div>
       <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight">

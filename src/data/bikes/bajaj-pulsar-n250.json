@@ -1,0 +1,31 @@
+{
+  "slug": "bajaj-pulsar-n250",
+  "brand": "Bajaj",
+  "model": "Pulsar N250",
+  "category": "Naked",
+  "nepalLaunchYear": 2023,
+  "currentPriceNpr": 500000,
+  "sampleData": true,
+  "imageHint": "naked-street",
+  "specs": {
+    "engineCc": 249.07,
+    "powerBhp": 24.5,
+    "mileageKmpl": 35,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "Dual channel"
+  },
+  "summary": "The N-series step-up for riders who aged out of 160s but are not ready for Duke money — strong content magnet in Nepal.",
+  "sources": ["Bajaj Nepal price cards", "Launch and scheme coverage"],
+  "priceHistory": [
+    { "date": "2023-08", "priceNpr": 469000, "note": "Early Nepal window (sample)" },
+    { "date": "2024-04", "priceNpr": 485000, "note": "Post-scheme reset" },
+    { "date": "2024-12", "priceNpr": 495000, "note": "Year-end list" },
+    { "date": "2025-06", "priceNpr": 500000, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    { "year": 2023, "title": "N250 arrives", "detail": "Fills the gap between N160 and bigger nakeds." },
+    { "year": 2024, "title": "Compare king", "detail": "Creators pit it against NS200, Apache 200, MT-15 money bands." },
+    { "year": 2025, "title": "Price firming", "detail": "List climbs; schemes still decide street quotes." }
+  ]
+}

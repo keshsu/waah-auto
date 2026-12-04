@@ -1,0 +1,31 @@
+{
+  "slug": "tvs-raider-125",
+  "brand": "TVS",
+  "model": "Raider 125",
+  "category": "Commuter",
+  "nepalLaunchYear": 2021,
+  "currentPriceNpr": 279900,
+  "sampleData": true,
+  "imageHint": "commuter-sporty",
+  "specs": {
+    "engineCc": 124.8,
+    "powerBhp": 11.2,
+    "mileageKmpl": 55,
+    "fuelType": "Petrol",
+    "transmission": "5-speed",
+    "abs": "CBS / single channel variants"
+  },
+  "summary": "Sporty 125 that punched above dull commute styling — popular with younger riders who want looks without 160cc money.",
+  "sources": ["TVS Nepal channel pricing notes", "Street presence observations"],
+  "priceHistory": [
+    { "date": "2021-09", "priceNpr": 239900, "note": "Launch window (sample)" },
+    { "date": "2023-04", "priceNpr": 259900, "note": "Kit refresh" },
+    { "date": "2024-11", "priceNpr": 274900, "note": "Festival list" },
+    { "date": "2025-06", "priceNpr": 279900, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    { "year": 2021, "title": "Youth 125 disruptor", "detail": "Raider makes commute bikes feel less boring." },
+    { "year": 2023, "title": "Feature race", "detail": "Connected/console talk keeps it in content cycles." },
+    { "year": 2025, "title": "Volume contender", "detail": "Still compared tightly with Shine and Pulsar 125-class bikes." }
+  ]
+}

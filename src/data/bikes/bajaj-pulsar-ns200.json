@@ -20,10 +20,26 @@
     "Nepal two-wheeler market observations"
   ],
   "priceHistory": [
-    { "date": "2019-01", "priceNpr": 365000, "note": "Earlier generation list (sample)" },
-    { "date": "2021-06", "priceNpr": 399000, "note": "Gradual hike" },
-    { "date": "2023-10", "priceNpr": 435000, "note": "Updated kit / ABS era" },
-    { "date": "2025-06", "priceNpr": 451000, "note": "Current list (sample)" }
+    {
+      "date": "2019-01",
+      "priceNpr": 365000,
+      "note": "Earlier generation list (sample)"
+    },
+    {
+      "date": "2021-06",
+      "priceNpr": 399000,
+      "note": "Gradual hike"
+    },
+    {
+      "date": "2023-10",
+      "priceNpr": 435000,
+      "note": "Updated kit / ABS era"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 451000,
+      "note": "Current list (sample)"
+    }
   ],
   "journey": [
     {
@@ -40,6 +56,38 @@
       "year": 2025,
       "title": "Still compared often",
       "detail": "Remains a default alternative to Duke / Apache performance street bikes."
+    }
+  ],
+  "lineageName": "Pulsar NS performance line",
+  "imageHint": "naked-street",
+  "evolution": [
+    {
+      "year": 2012,
+      "eraLabel": "NS idea",
+      "look": "Naked sport posture that looked race-derived next to commute bikes.",
+      "vibe": "The almost-track dream for street riders.",
+      "whatChanged": "Pulsar split into lifestyle N/NS identities."
+    },
+    {
+      "year": 2017,
+      "eraLabel": "NS200 Nepal foothold",
+      "look": "Performance naked presence in valley traffic.",
+      "vibe": "When someone said serious Pulsar, NS200 often came up.",
+      "whatChanged": "Raised the bar above 150cc commute sport."
+    },
+    {
+      "year": 2021,
+      "eraLabel": "ABS / kit era",
+      "look": "Safer braking expectations on the same aggressive stance.",
+      "vibe": "Buyers asked about ABS as much as power.",
+      "whatChanged": "Safety kit became part of the evolution story."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Still the punchy mid-range reference in Nepal compares.",
+      "vibe": "Creators pair it with Duke / Apache money talks.",
+      "whatChanged": "Price history matters because the emotional slot stayed filled."
     }
   ]
 }

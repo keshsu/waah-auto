@@ -20,10 +20,26 @@
     "Public launch coverage in Nepal auto media"
   ],
   "priceHistory": [
-    { "date": "2023-06", "priceNpr": 399000, "note": "Approx launch window" },
-    { "date": "2024-01", "priceNpr": 409000, "note": "Post-festival reset" },
-    { "date": "2024-10", "priceNpr": 415000, "note": "Dashain scheme baseline" },
-    { "date": "2025-06", "priceNpr": 419000, "note": "Current list (sample)" }
+    {
+      "date": "2023-06",
+      "priceNpr": 399000,
+      "note": "Approx launch window"
+    },
+    {
+      "date": "2024-01",
+      "priceNpr": 409000,
+      "note": "Post-festival reset"
+    },
+    {
+      "date": "2024-10",
+      "priceNpr": 415000,
+      "note": "Dashain scheme baseline"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 419000,
+      "note": "Current list (sample)"
+    }
   ],
   "journey": [
     {
@@ -40,6 +56,38 @@
       "year": 2025,
       "title": "Price firming",
       "detail": "List price edges up while festival discounts remain the real street price story."
+    }
+  ],
+  "lineageName": "Pulsar street lineage → N160",
+  "imageHint": "naked-street",
+  "evolution": [
+    {
+      "year": 2001,
+      "eraLabel": "Original Pulsar idea",
+      "look": "Sharp early-2000s street bike that made sporty commute mainstream in South Asia.",
+      "vibe": "Riders remember Pulsar as the bike that felt faster than a dull 100cc.",
+      "whatChanged": "Created the Pulsar hunger — performance language for everyday roads."
+    },
+    {
+      "year": 2014,
+      "eraLabel": "150 / 180 era on Nepal streets",
+      "look": "Familiar tank and tail that filled campuses and courier runs.",
+      "vibe": "If you grew up here, this silhouette is nostalgia.",
+      "whatChanged": "Volume Pulsars became the default “I want something sportier” purchase."
+    },
+    {
+      "year": 2023,
+      "eraLabel": "N160 Nepal chapter",
+      "look": "New-gen N-face, LED mood, sharper street stance.",
+      "vibe": "This is the Pulsar young riders film today.",
+      "whatChanged": "Design language jumped; same family name, new emotional frame for creators."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Current N160 as parked outside Kathmandu cafés and reels.",
+      "vibe": "Then vs now is the story — not just a price tag.",
+      "whatChanged": "Price schemes + content culture make N160 a compare staple."
     }
   ]
 }

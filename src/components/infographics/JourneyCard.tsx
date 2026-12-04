@@ -14,7 +14,7 @@ export function JourneyCard({ bike, cardId }: Props) {
       className="w-full max-w-[1200px] rounded-xl border border-slate-200 bg-white p-6 text-slate-900 shadow-sm"
       style={{ width: 1200 }}
     >
-      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-teal-700">
+      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#6f8800]">
         Model journey · Nepal
       </div>
       <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight">
@@ -30,7 +30,7 @@ export function JourneyCard({ bike, cardId }: Props) {
             key={`${event.year}-${event.title}`}
             className="rounded-lg border border-slate-200 bg-slate-50 p-4"
           >
-            <div className="text-sm font-semibold text-teal-800">{event.year}</div>
+            <div className="text-sm font-semibold text-[#0f0f0f]">{event.year}</div>
             <div className="mt-1 font-medium text-slate-900">{event.title}</div>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
               {event.detail}

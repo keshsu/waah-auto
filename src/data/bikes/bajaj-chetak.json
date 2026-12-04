@@ -1,0 +1,29 @@
+{
+  "slug": "bajaj-chetak",
+  "brand": "Bajaj",
+  "model": "Chetak",
+  "category": "Electric",
+  "nepalLaunchYear": 2024,
+  "currentPriceNpr": 324000,
+  "sampleData": true,
+  "imageHint": "ev-scooter",
+  "specs": {
+    "engineCc": 0,
+    "powerBhp": 4.2,
+    "mileageKmpl": 0,
+    "fuelType": "Electric",
+    "transmission": "Automatic",
+    "abs": "CBS"
+  },
+  "summary": "Flagship EV scooter conversation in Nepal — ownership depends as much on charging access as on the sticker.",
+  "sources": ["Bajaj EV Nepal pricing notes", "Dealer EV desk conversations"],
+  "priceHistory": [
+    { "date": "2024-05", "priceNpr": 310000, "note": "Early offer window (sample)" },
+    { "date": "2025-01", "priceNpr": 324000, "note": "Variant-dependent list" },
+    { "date": "2025-06", "priceNpr": 324000, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    { "year": 2024, "title": "EV showroom presence", "detail": "Chetak becomes the default EV scooter reference." },
+    { "year": 2025, "title": "Reality check content", "detail": "Range and charging stories dominate creator reviews." }
+  ]
+}

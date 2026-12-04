@@ -10,6 +10,16 @@ export type JourneyEvent = {
   detail: string;
 };
 
+/** Then → now generation beats for the Waah Auto evolution theme */
+export type EvolutionEra = {
+  year: number;
+  eraLabel: string;
+  look: string;
+  vibe: string;
+  whatChanged: string;
+  imageUrl?: string;
+};
+
 export type BikeSpecs = {
   engineCc: number;
   powerBhp: number;
@@ -27,9 +37,13 @@ export type Bike = {
   nepalLaunchYear: number;
   currentPriceNpr: number;
   sampleData: boolean;
+  imageHint?: string;
+  imageUrl?: string;
+  lineageName?: string;
   specs: BikeSpecs;
   summary: string;
   sources: string[];
   priceHistory: PricePoint[];
   journey: JourneyEvent[];
+  evolution?: EvolutionEra[];
 };

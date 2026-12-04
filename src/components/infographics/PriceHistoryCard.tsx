@@ -30,7 +30,7 @@ export function PriceHistoryCard({ bike, cardId }: Props) {
       className="w-full max-w-[1200px] rounded-xl border border-slate-200 bg-white p-6 text-slate-900 shadow-sm"
       style={{ width: 1200 }}
     >
-      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-teal-700">
+      <div className="mb-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#6f8800]">
         Price history · Nepal (NPR)
       </div>
       <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight">
@@ -58,9 +58,9 @@ export function PriceHistoryCard({ bike, cardId }: Props) {
             <Line
               type="monotone"
               dataKey="priceNpr"
-              stroke="#0f766e"
+              stroke="#0f0f0f"
               strokeWidth={3}
-              dot={{ r: 4, fill: "#0f766e" }}
+              dot={{ r: 4, fill: "#c8f000", stroke: "#0f0f0f", strokeWidth: 1 }}
               name="Price"
             />
           </LineChart>

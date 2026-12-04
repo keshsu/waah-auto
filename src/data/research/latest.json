@@ -1,0 +1,127 @@
+{
+  "scrapedAt": "2026-12-04T16:48:09.840Z",
+  "pipeline": [
+    "1. Scrape public pages with citation metadata",
+    "2. Store raw JSON (immutable research log)",
+    "3. Draft signals for editors",
+    "4. Human verify → promote into bikes/articles",
+    "5. Publish with source links + dates"
+  ],
+  "sourcesAttempted": 4,
+  "sourcesOk": 1,
+  "results": [
+    {
+      "id": "nepaldrives-home",
+      "name": "Nepal Drives",
+      "type": "news",
+      "url": "https://www.nepaldrives.com/",
+      "finalUrl": "https://www.nepaldrives.com/",
+      "ok": true,
+      "title": "Latest Car, Bike, Scooter & EV News in Nepal | Nepal Drives",
+      "description": "Stay updated with the latest car, bike, scooter, and EV news in Nepal. NepalDrives delivers in-depth stories, reviews, and insights on the latest automotive trends. Your go-to source for everything on wheels!",
+      "headingCount": 25,
+      "linkCount": 20,
+      "priceMentionCount": 5,
+      "topHeadings": [
+        {
+          "tag": "h2",
+          "text": "Nepal-bound Jetour TX electric SUV receives over 20,000 orders in 48 hours in China"
+        },
+        {
+          "tag": "h2",
+          "text": "Honda Alpha EV Launched in India at Rs 18.99 Lakh With 502km Range"
+        },
+        {
+          "tag": "h2",
+          "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh"
+        },
+        {
+          "tag": "h2",
+          "text": "Changan Nevo Q05 to Launch in Butwal and Itahari Next Week"
+        },
+        {
+          "tag": "h2",
+          "text": "Buy a BYD and Get a Chance to Win One Year of Free EMI"
+        },
+        {
+          "tag": "h2",
+          "text": "Honda Alpha Electric SUV to Make Global Debut Tomorrow; Could It Come to Nepal?"
+        },
+        {
+          "tag": "h2",
+          "text": "Royal Enfield Himalayan 750 Launched in India at Rs 4.89 lakh; Nepal Launch Remains Uncertain"
+        },
+        {
+          "tag": "h2",
+          "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh"
+        }
+      ],
+      "topLinks": [
+        {
+          "text": "International News",
+          "href": "https://www.nepaldrives.com/international-news"
+        },
+        {
+          "text": "Changan Nevo Q05 Launched in Itahari and Butwal",
+          "href": "https://www.nepaldrives.com/changan-nevo-q05-launched-in-itahari-and-butwal"
+        },
+        {
+          "text": "Nepal-bound Jetour TX electric SUV receives over 20,000 orders in 48 hours in China November 30, 2026",
+          "href": "https://www.nepaldrives.com/nepal-bound-jetour-tx-electric-suv-receives-over-20-000-orders-in-48-hours-in-china"
+        },
+        {
+          "text": "Honda Alpha EV Launched in India at Rs 18.99 Lakh With 502km Range December 2, 2026",
+          "href": "https://www.nepaldrives.com/honda-alpha-ev-launched-in-india-at-rs-18-99-lakh-with-502km-range"
+        },
+        {
+          "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh November 28, 2026",
+          "href": "https://www.nepaldrives.com/updated-yamaha-fascino-125-fi-hybrid-launched-in-nepal-price-starts-at-rs-2-99-lakh"
+        },
+        {
+          "text": "Changan Nevo Q05 to Launch in Butwal and Itahari Next Week November 27, 2026",
+          "href": "https://www.nepaldrives.com/changan-nevo-q05-to-launch-in-butwal-and-itahari-next-week"
+        },
+        {
+          "text": "Buy a BYD and Get a Chance to Win One Year of Free EMI November 27, 2026",
+          "href": "https://www.nepaldrives.com/buy-a-byd-and-get-a-chance-to-win-one-year-of-free-emi"
+        },
+        {
+          "text": "Honda Alpha Electric SUV to Make Global Debut Tomorrow; Could It Come to Nepal? December 1, 2026",
+          "href": "https://www.nepaldrives.com/honda-alpha-electric-suv-to-make-global-debut-tomorrow-could-it-come-to-nepal"
+        }
+      ],
+      "priceMentions": [
+        "Rs 18.99 Lakh",
+        "Rs. 2.99 Lakh",
+        "Rs 4.89 lakh",
+        "Rs 40,000",
+        "Rs 1 Lakh"
+      ],
+      "rawFile": "data/research/raw/2026-12-04_nepaldrives-home.json"
+    },
+    {
+      "id": "nepaldrives-two-wheelers",
+      "name": "Nepal Drives — search bikes",
+      "type": "news",
+      "url": "https://www.nepaldrives.com/?s=bike",
+      "ok": false,
+      "error": "HTTP 404 for https://www.nepaldrives.com/?s=bike"
+    },
+    {
+      "id": "bikenepal-home",
+      "name": "Bike Nepal",
+      "type": "catalog",
+      "url": "https://bikenepal.com/",
+      "ok": false,
+      "error": "HTTP 526 for https://bikenepal.com/"
+    },
+    {
+      "id": "bikenepal-price",
+      "name": "Bike Nepal Price List",
+      "type": "prices",
+      "url": "https://bikenepal.com/price/",
+      "ok": false,
+      "error": "HTTP 403 for https://bikenepal.com/price/"
+    }
+  ]
+}

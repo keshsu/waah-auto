@@ -1,0 +1,213 @@
+{
+  "authenticity": {
+    "stage": "raw",
+    "verified": false,
+    "policy": "Cited public pull only. Not auto-published as verified Waah Auto truth."
+  },
+  "source": {
+    "id": "nepaldrives-home",
+    "name": "Nepal Drives",
+    "url": "https://www.nepaldrives.com/",
+    "type": "news",
+    "notes": "Nepal auto news & launch coverage"
+  },
+  "scrapedAt": "2026-12-04T16:48:09.840Z",
+  "httpStatus": 200,
+  "finalUrl": "https://www.nepaldrives.com/",
+  "contentHash": "3aed4ffbae574e3c",
+  "signals": {
+    "title": "Latest Car, Bike, Scooter & EV News in Nepal | Nepal Drives",
+    "description": "Stay updated with the latest car, bike, scooter, and EV news in Nepal. NepalDrives delivers in-depth stories, reviews, and insights on the latest automotive trends. Your go-to source for everything on wheels!",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Nepal-bound Jetour TX electric SUV receives over 20,000 orders in 48 hours in China"
+      },
+      {
+        "tag": "h2",
+        "text": "Honda Alpha EV Launched in India at Rs 18.99 Lakh With 502km Range"
+      },
+      {
+        "tag": "h2",
+        "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh"
+      },
+      {
+        "tag": "h2",
+        "text": "Changan Nevo Q05 to Launch in Butwal and Itahari Next Week"
+      },
+      {
+        "tag": "h2",
+        "text": "Buy a BYD and Get a Chance to Win One Year of Free EMI"
+      },
+      {
+        "tag": "h2",
+        "text": "Honda Alpha Electric SUV to Make Global Debut Tomorrow; Could It Come to Nepal?"
+      },
+      {
+        "tag": "h2",
+        "text": "Royal Enfield Himalayan 750 Launched in India at Rs 4.89 lakh; Nepal Launch Remains Uncertain"
+      },
+      {
+        "tag": "h2",
+        "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh"
+      },
+      {
+        "tag": "h2",
+        "text": "Changan Nevo Q05 to Launch in Butwal and Itahari Next Week"
+      },
+      {
+        "tag": "h2",
+        "text": "Buy a BYD and Get a Chance to Win One Year of Free EMI"
+      },
+      {
+        "tag": "h2",
+        "text": "Ather Opens 17th Experience Center in Tandi, Chitwan"
+      },
+      {
+        "tag": "h2",
+        "text": "Ather Opens 17th Experience Center in Tandi, Chitwan"
+      },
+      {
+        "tag": "h2",
+        "text": "Honda Alpha EV Launched in India at Rs 18.99 Lakh With 502km Range"
+      },
+      {
+        "tag": "h2",
+        "text": "iCaur Robox Concept Breaks Away From Boxy SUV Design"
+      },
+      {
+        "tag": "h2",
+        "text": "Changan Nevo X Concept Debuts With Retractable Steering Wheel and Rotating Seats"
+      },
+      {
+        "tag": "h2",
+        "text": "Honda Alpha Electric SUV to Make Global Debut Tomorrow; Could It Come to Nepal?"
+      },
+      {
+        "tag": "h2",
+        "text": "Royal Enfield Himalayan 750 Launched in India at Rs 4.89 lakh; Nepal Launch Remains Uncertain"
+      },
+      {
+        "tag": "h2",
+        "text": "Nepal-bound Jetour TX electric SUV receives over 20,000 orders in 48 hours in China"
+      },
+      {
+        "tag": "h2",
+        "text": "Ultraviolette Announces Dashain Offer in Nepal, X47 Buyers to Get Free Helmet and Diamond Coating"
+      },
+      {
+        "tag": "h2",
+        "text": "Benelli Dashain Offer: Up to Rs 40,000 Exchange Bonus, Easy Financing Facility"
+      },
+      {
+        "tag": "h2",
+        "text": "Honda Nepal Announces Festive Scheme With Cash Prizes Up To Rs 1 Lakh"
+      },
+      {
+        "tag": "h2",
+        "text": "Suzuki Motorcycles Nepal Announces Festive Offer With Up to Rs 1 Lakh Discount"
+      },
+      {
+        "tag": "h2",
+        "text": "Haval Jolion Max EV: Making A Case For GWM"
+      },
+      {
+        "tag": "h2",
+        "text": "Changan Nevo Q05: Makes Sense"
+      },
+      {
+        "tag": "h2",
+        "text": "Jetour T2: Ready 2 Rumble"
+      }
+    ],
+    "articleLinks": [
+      {
+        "text": "International News",
+        "href": "https://www.nepaldrives.com/international-news"
+      },
+      {
+        "text": "Changan Nevo Q05 Launched in Itahari and Butwal",
+        "href": "https://www.nepaldrives.com/changan-nevo-q05-launched-in-itahari-and-butwal"
+      },
+      {
+        "text": "Nepal-bound Jetour TX electric SUV receives over 20,000 orders in 48 hours in China November 30, 2026",
+        "href": "https://www.nepaldrives.com/nepal-bound-jetour-tx-electric-suv-receives-over-20-000-orders-in-48-hours-in-china"
+      },
+      {
+        "text": "Honda Alpha EV Launched in India at Rs 18.99 Lakh With 502km Range December 2, 2026",
+        "href": "https://www.nepaldrives.com/honda-alpha-ev-launched-in-india-at-rs-18-99-lakh-with-502km-range"
+      },
+      {
+        "text": "Updated Yamaha Fascino 125 Fi Hybrid Launched in Nepal, Price Starts at Rs. 2.99 Lakh November 28, 2026",
+        "href": "https://www.nepaldrives.com/updated-yamaha-fascino-125-fi-hybrid-launched-in-nepal-price-starts-at-rs-2-99-lakh"
+      },
+      {
+        "text": "Changan Nevo Q05 to Launch in Butwal and Itahari Next Week November 27, 2026",
+        "href": "https://www.nepaldrives.com/changan-nevo-q05-to-launch-in-butwal-and-itahari-next-week"
+      },
+      {
+        "text": "Buy a BYD and Get a Chance to Win One Year of Free EMI November 27, 2026",
+        "href": "https://www.nepaldrives.com/buy-a-byd-and-get-a-chance-to-win-one-year-of-free-emi"
+      },
+      {
+        "text": "Honda Alpha Electric SUV to Make Global Debut Tomorrow; Could It Come to Nepal? December 1, 2026",
+        "href": "https://www.nepaldrives.com/honda-alpha-electric-suv-to-make-global-debut-tomorrow-could-it-come-to-nepal"
+      },
+      {
+        "text": "Royal Enfield Himalayan 750 Launched in India at Rs 4.89 lakh; Nepal Launch Remains Uncertain November 30, 2026",
+        "href": "https://www.nepaldrives.com/royal-enfield-himalayan-750-launched-in-india-at-rs-4-89-lakh-nepal-launch-remains-uncertain"
+      },
+      {
+        "text": "Ather Opens 17th Experience Center in Tandi, Chitwan November 26, 2026",
+        "href": "https://www.nepaldrives.com/ather-opens-17th-experience-center-in-tandi-chitwan-1"
+      },
+      {
+        "text": "Ather Opens 17th Experience Center in Tandi, Chitwan November 26, 2026",
+        "href": "https://www.nepaldrives.com/ather-opens-17th-experience-center-in-tandi-chitwan"
+      },
+      {
+        "text": "iCaur Robox Concept Breaks Away From Boxy SUV Design December 2, 2026",
+        "href": "https://www.nepaldrives.com/icaur-robox-concept-breaks-away-from-boxy-suv-design"
+      },
+      {
+        "text": "Changan Nevo X Concept Debuts With Retractable Steering Wheel and Rotating Seats December 2, 2026",
+        "href": "https://www.nepaldrives.com/changan-nevo-x-concept-debuts-with-retractable-steering-wheel-and-rotating-seats"
+      },
+      {
+        "text": "Ultraviolette Announces Dashain Offer in Nepal, X47 Buyers to Get Free Helmet and Diamond Coating October 7, 2026",
+        "href": "https://www.nepaldrives.com/ultraviolette-announces-dashain-offer-in-nepal-x47-buyers-to-get-free-helmet-and-diamond-coating"
+      },
+      {
+        "text": "Benelli Dashain Offer: Up to Rs 40,000 Exchange Bonus, Easy Financing Facility October 5, 2026",
+        "href": "https://www.nepaldrives.com/benelli-dashain-offer-up-to-rs-40-000-exchange-bonus-easy-financing-facility"
+      },
+      {
+        "text": "Honda Nepal Announces Festive Scheme With Cash Prizes Up To Rs 1 Lakh October 2, 2026",
+        "href": "https://www.nepaldrives.com/honda-nepal-announces-festive-scheme-with-cash-prizes-up-to-rs-1-lakh"
+      },
+      {
+        "text": "Suzuki Motorcycles Nepal Announces Festive Offer With Up to Rs 1 Lakh Discount September 30, 2026",
+        "href": "https://www.nepaldrives.com/suzuki-motorcycles-nepal-announces-festive-offer-with-up-to-rs-1-lakh-discount"
+      },
+      {
+        "text": "Haval Jolion Max EV: Making A Case For GWM November 3, 2026",
+        "href": "https://www.nepaldrives.com/haval-jolion-max-ev-making-a-case-for-gwm"
+      },
+      {
+        "text": "Changan Nevo Q05: Makes Sense October 18, 2026",
+        "href": "https://www.nepaldrives.com/changan-nevo-q05-makes-sense"
+      },
+      {
+        "text": "Jetour T2: Ready 2 Rumble October 14, 2026",
+        "href": "https://www.nepaldrives.com/jetour-t2-ready-2-rumble"
+      }
+    ],
+    "priceMentions": [
+      "Rs 18.99 Lakh",
+      "Rs. 2.99 Lakh",
+      "Rs 4.89 lakh",
+      "Rs 40,000",
+      "Rs 1 Lakh"
+    ]
+  }
+}

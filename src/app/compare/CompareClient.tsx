@@ -26,18 +26,20 @@ export function CompareClient({ bikes, initialA, initialB }: Props) {
   );
 
   if (!a || !b) {
-    return <p className="mt-6 text-slate-600">Not enough bikes to compare.</p>;
+    return (
+      <p className="mt-6 text-[var(--soft)]">Not enough bikes to compare.</p>
+    );
   }
 
   const cardId = "compare-card";
 
   return (
     <div className="mt-8">
-      <div className="grid gap-4 rounded-xl border border-slate-200 bg-white p-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
+      <div className="grid gap-4 rounded-2xl border border-[var(--border)] bg-[var(--paper)] p-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
         <label className="block text-sm">
-          <span className="mb-1 block text-slate-600">Bike A</span>
+          <span className="mb-1 block text-[var(--soft)]">Bike A</span>
           <select
-            className="w-full rounded-md border border-slate-300 px-3 py-2"
+            className="w-full rounded-xl border border-[var(--border)] bg-white px-3 py-2"
             value={a.slug}
             onChange={(e) => setASlug(e.target.value)}
           >
@@ -49,9 +51,9 @@ export function CompareClient({ bikes, initialA, initialB }: Props) {
           </select>
         </label>
         <label className="block text-sm">
-          <span className="mb-1 block text-slate-600">Bike B</span>
+          <span className="mb-1 block text-[var(--soft)]">Bike B</span>
           <select
-            className="w-full rounded-md border border-slate-300 px-3 py-2"
+            className="w-full rounded-xl border border-[var(--border)] bg-white px-3 py-2"
             value={b.slug}
             onChange={(e) => setBSlug(e.target.value)}
           >

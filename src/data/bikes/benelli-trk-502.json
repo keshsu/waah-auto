@@ -1,0 +1,30 @@
+{
+  "slug": "benelli-trk-502",
+  "brand": "Benelli",
+  "model": "TRK 502",
+  "category": "Adventure",
+  "nepalLaunchYear": 2020,
+  "currentPriceNpr": 1700000,
+  "sampleData": true,
+  "imageHint": "adventure-premium",
+  "specs": {
+    "engineCc": 500,
+    "powerBhp": 47,
+    "mileageKmpl": 25,
+    "fuelType": "Petrol",
+    "transmission": "6-speed",
+    "abs": "Dual channel"
+  },
+  "summary": "Premium adventure ticket often cited in Nepal’s expensive-bike conversations — lifestyle touring more than commute.",
+  "sources": ["Benelli Nepal distributor lists", "Premium segment observations"],
+  "priceHistory": [
+    { "date": "2021-03", "priceNpr": 1450000, "note": "Earlier list (sample)" },
+    { "date": "2023-06", "priceNpr": 1600000, "note": "Segment hike" },
+    { "date": "2025-06", "priceNpr": 1700000, "note": "Current list (sample)" }
+  ],
+  "journey": [
+    { "year": 2020, "title": "ADV alternative", "detail": "TRK gives Nepal a twin ADV option below exotic imports." },
+    { "year": 2024, "title": "Aspiration content", "detail": "Shows up in most-expensive roundups and tour vlogs." },
+    { "year": 2025, "title": "Premium lane", "detail": "Remains a high-NPR showroom magnet." }
+  ]
+}

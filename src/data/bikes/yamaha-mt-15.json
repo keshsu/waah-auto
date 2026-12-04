@@ -20,10 +20,26 @@
     "Public Nepal price lists"
   ],
   "priceHistory": [
-    { "date": "2022-08", "priceNpr": 529900, "note": "Early V2 window (sample)" },
-    { "date": "2023-10", "priceNpr": 549900, "note": "Festival season list" },
-    { "date": "2024-09", "priceNpr": 559900, "note": "Minor revision pricing" },
-    { "date": "2025-06", "priceNpr": 569900, "note": "Current list (sample)" }
+    {
+      "date": "2022-08",
+      "priceNpr": 529900,
+      "note": "Early V2 window (sample)"
+    },
+    {
+      "date": "2023-10",
+      "priceNpr": 549900,
+      "note": "Festival season list"
+    },
+    {
+      "date": "2024-09",
+      "priceNpr": 559900,
+      "note": "Minor revision pricing"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 569900,
+      "note": "Current list (sample)"
+    }
   ],
   "journey": [
     {
@@ -40,6 +56,31 @@
       "year": 2025,
       "title": "Premium tier holds",
       "detail": "Price stays elevated vs Bajaj/TVS rivals with similar displacement."
+    }
+  ],
+  "lineageName": "Yamaha MT-15 street evolution",
+  "imageHint": "naked-street",
+  "evolution": [
+    {
+      "year": 2019,
+      "eraLabel": "MT-15 arrives (region)",
+      "look": "Dark mini-streetfighter look borrowed from bigger MTs.",
+      "vibe": "Premium 155 feeling vs mass Pulsars.",
+      "whatChanged": "Yamaha opened a lifestyle naked lane under R15 DNA."
+    },
+    {
+      "year": 2022,
+      "eraLabel": "V2 Nepal push",
+      "look": "Updated face and detailing for showroom photos.",
+      "vibe": "Status 155 for Kathmandu creators.",
+      "whatChanged": "Became the worth-the-extra-NPR compare magnet."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Current V2 as parked flex in reels.",
+      "vibe": "Then: new exotic. Now: known quantity with a price graph.",
+      "whatChanged": "Evolution is refinement + price ladder."
     }
   ]
 }

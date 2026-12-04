@@ -20,10 +20,26 @@
     "Launch coverage"
   ],
   "priceHistory": [
-    { "date": "2023-04", "priceNpr": 459900, "note": "Launch window (sample)" },
-    { "date": "2024-02", "priceNpr": 474900, "note": "Color / trim refresh" },
-    { "date": "2024-11", "priceNpr": 484900, "note": "Festival list" },
-    { "date": "2025-06", "priceNpr": 494900, "note": "Current list (sample)" }
+    {
+      "date": "2023-04",
+      "priceNpr": 459900,
+      "note": "Launch window (sample)"
+    },
+    {
+      "date": "2024-02",
+      "priceNpr": 474900,
+      "note": "Color / trim refresh"
+    },
+    {
+      "date": "2024-11",
+      "priceNpr": 484900,
+      "note": "Festival list"
+    },
+    {
+      "date": "2025-06",
+      "priceNpr": 494900,
+      "note": "Current list (sample)"
+    }
   ],
   "journey": [
     {
@@ -40,6 +56,30 @@
       "year": 2025,
       "title": "Steady climb",
       "detail": "List price rises; street deals still depend on festival schemes."
+    }
+  ],
+  "lineageName": "RE 350 → Hunter lifestyle",
+  "evolution": [
+    {
+      "year": 2009,
+      "eraLabel": "Classic 350 mindshare",
+      "look": "Thump + chrome nostalgia that defined RE in Nepal.",
+      "vibe": "Touring dreams and café parking.",
+      "whatChanged": "RE owned character bike before Hunter existed."
+    },
+    {
+      "year": 2023,
+      "eraLabel": "Hunter 350 lands",
+      "look": "Shorter, street-flat track attitude.",
+      "vibe": "Younger RE without full Classic cosplay.",
+      "whatChanged": "Opened RE to city riders who found Classic tall/heavy."
+    },
+    {
+      "year": 2025,
+      "eraLabel": "Now",
+      "look": "Hunter as customization and reel magnet.",
+      "vibe": "Then: Classic romance. Now: Hunter street culture.",
+      "whatChanged": "Same family emotion, different silhouette story."
     }
   ]
 }

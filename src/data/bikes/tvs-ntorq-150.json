@@ -1,0 +1,28 @@
+{
+  "slug": "tvs-ntorq-150",
+  "brand": "TVS",
+  "model": "Ntorq 150",
+  "category": "Scooter",
+  "nepalLaunchYear": 2025,
+  "currentPriceNpr": 369900,
+  "sampleData": true,
+  "imageHint": "scooter-sport",
+  "specs": {
+    "engineCc": 149.7,
+    "powerBhp": 13,
+    "mileageKmpl": 40,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "abs": "Single channel"
+  },
+  "summary": "Performance scooter headline machine — tracked closely for Nepal availability, pricing, and youth demand.",
+  "sources": ["TVS Nepal / distributor launch notes", "Public launch coverage"],
+  "priceHistory": [
+    { "date": "2025-09", "priceNpr": 369900, "note": "Introductory Nepal list (sample)" },
+    { "date": "2025-11", "priceNpr": 369900, "note": "Hold through early schemes" }
+  ],
+  "journey": [
+    { "year": 2025, "title": "Nepal launch watch → list", "detail": "Enters the performance scooter conversation with a clear NPR card." },
+    { "year": 2026, "title": "Rival pressure", "detail": "Compared constantly with Dio 125 and entry nakeds." }
+  ]
+}
